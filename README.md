@@ -14,5 +14,5 @@ python3 main.py
 ```
 
 It writes `/output/entry.txt` (override with `OUTPUT_DIR` for local runs).
-The line is 149 characters, one sentence, inside the competition's
+The line is 145 characters, one sentence, inside the competition's
 1–200 character gate.
